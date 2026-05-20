@@ -1,0 +1,215 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "$metadata": {
+    "name": "Bambootel Design System",
+    "source": {
+      "library": "JB Design System",
+      "libraryKey": "lk-4f0ce22e0dc02ac0f3b8c7badba48cad3788c637b79e2cc43450e7129ce6872827bf3d932a46e104ad414c05dc9f3f8cf614c640627cf3cae58f5aea67a4a9a2",
+      "figmaFile": "h48MlMByD9rUOU8LKthOh2",
+      "frameNode": "25377:58418",
+      "figmaUrl": "https://www.figma.com/design/h48MlMByD9rUOU8LKthOh2/Bambootel---Design?node-id=25377-58418"
+    },
+    "extractedAt": "2026-05-19",
+    "notes": "Token names and architecture were captured via Figma MCP library search. Raw values (hex colors, px floats, font sizes) require an active selection in the Figma desktop app to extract — see the 'value' fields marked TODO and the instructions at the bottom of this file.",
+    "collections": [
+      "1. Colours (semantic)",
+      "2. Spacing",
+      "3. Radius",
+      "*Primitives (base colors & font families)",
+      "Text Styles (typography compositions)"
+    ]
+  },
+
+  "primitives": {
+    "$collection": "*Primitives",
+    "$variableSetKey": "f697cbd5ea174cf2edd9e337fadbbffac02bd7b1",
+    "colours": {
+      "brand": {
+        "25":  { "$type": "color", "$value": "TODO", "$figmaKey": "1605f86cc6cd6b5af6f7be17ce41318b46eb7142" },
+        "50":  { "$type": "color", "$value": "TODO", "$figmaKey": "77a48035f68e91f647d10ee5fbbbe91aa9ebfbf9" },
+        "100": { "$type": "color", "$value": "TODO", "$figmaKey": "78022a4984cfb8aba0947a38d902bb3aaac10db9" },
+        "200": { "$type": "color", "$value": "TODO", "$figmaKey": "1664abb243da5416650acc6c79deac651d40e133" },
+        "300": { "$type": "color", "$value": "TODO", "$figmaKey": "118a942188b7b441cd2d0663361b8f75123d96d4" },
+        "400": { "$type": "color", "$value": "TODO", "$figmaKey": "3dce2b544a46ba8395300b5ff3c0d7d2eee9cb16" },
+        "500": { "$type": "color", "$value": "TODO", "$figmaKey": "62cd12103b2b435508c0371f93ebc75a9d78a82f" },
+        "600": { "$type": "color", "$value": "TODO", "$figmaKey": "f492b577534c6d2f71e97600f4075b47ac5332df" },
+        "700": { "$type": "color", "$value": "TODO", "$figmaKey": "e0a383d0ecc8e8164188dfa7aee5be9236c45721" },
+        "800": { "$type": "color", "$value": "TODO", "$figmaKey": "6299ff992cfdb2327d615e72a1b43786c1d8363c" },
+        "900": { "$type": "color", "$value": "TODO", "$figmaKey": "c5f2e7e138d41fb7ddf74647758468fe8e91def3" },
+        "950": { "$type": "color", "$value": "TODO", "$figmaKey": "cc35ddbeff44194002a776862b8e26de4ebe1d0f" }
+      },
+      "gray-dark-mode-alpha": {
+        "25":  { "$type": "color", "$value": "TODO", "$figmaKey": "955defb82e2f988fd45db2595988fb65040b5b6d" },
+        "50":  { "$type": "color", "$value": "TODO", "$figmaKey": "4dd742471518ccf62c84d08a611c58f1ec2c17a1" },
+        "100": { "$type": "color", "$value": "TODO", "$figmaKey": "2c485a44ee4cdc2f630ef6767c78e5653131168f" },
+        "200": { "$type": "color", "$value": "TODO", "$figmaKey": "05d904d05cd427c7f4c7b330a067488a1bc87542" },
+        "300": { "$type": "color", "$value": "TODO", "$figmaKey": "e661fc523813f0204c6575073ecf4caf20906954" },
+        "400": { "$type": "color", "$value": "TODO", "$figmaKey": "0771f1cf7e6906988c0dca43766896e93a6adbc8" },
+        "500": { "$type": "color", "$value": "TODO", "$figmaKey": "11fcc4474653d9a2463c03b1f0ca992543f8ecd3" },
+        "600": { "$type": "color", "$value": "TODO", "$figmaKey": "60e11166a815e3cc017d96c1c22d3c946c5ce527" },
+        "700": { "$type": "color", "$value": "TODO", "$figmaKey": "ff01b09eb79834b4a6049700e67be43728ec3a39" },
+        "800": { "$type": "color", "$value": "TODO", "$figmaKey": "9b0a5752855f568dc646f0096f82b6866d67412a" },
+        "900": { "$type": "color", "$value": "TODO", "$figmaKey": "8c3f7e731c37a273a303eaa2bed9fa766b9cb3ad" },
+        "950": { "$type": "color", "$value": "TODO", "$figmaKey": "df83dbd38f2b7fc84303690b6baa7e3dca75c259" }
+      }
+    },
+    "fontFamily": {
+      "body":    { "$type": "fontFamily", "$value": "TODO", "$figmaKey": "9c6084bd2dc559160e697279be29268d33eabb5b" },
+      "display": { "$type": "fontFamily", "$value": "TODO", "$figmaKey": "9a05380d4a14216e969285ea2be95ff7679a9aeb" }
+    }
+  },
+
+  "color": {
+    "$collection": "1. Colours",
+    "$variableSetKey": "5ec83add46c0a3ab26aee21c53cea53992e4a431",
+    "background": {
+      "bg-primary":            { "$type": "color", "$value": "TODO", "$figmaKey": "ff6f0b44ecaa83c9fdbdf3ee76053e3bc1e47b09" },
+      "bg-secondary":          { "$type": "color", "$value": "TODO", "$figmaKey": "bfc324245b24394589543324d84d509532f314ac" },
+      "bg-tertiary":           { "$type": "color", "$value": "TODO", "$figmaKey": "48e9db9405a855ffdb4b1e73df4e67585b60d9f6" },
+      "bg-quarterary":         { "$type": "color", "$value": "TODO", "$figmaKey": "6ce61702da2de2ab1d03c451ce6322ce2ef706df" },
+      "bg-brand-primary":      { "$type": "color", "$value": "TODO", "$figmaKey": "c958c39c5be5acb7fbe44bb05e95aef24df1ce93" },
+      "bg-brand-secondary":    { "$type": "color", "$value": "TODO", "$figmaKey": "291d6442d68f6bfbb1b2a8db10fe0931f8406d17" },
+      "bg-brand-secondary-2":  { "$type": "color", "$value": "TODO", "$figmaKey": "98386b543e23af9a885bbdcec83ab24f21f964c6" },
+      "bg-brand-secondary-3":  { "$type": "color", "$value": "TODO", "$figmaKey": "5e658bc7d59a288a3010d29576c541d1c172b077" },
+      "bg-brand-secondary-4":  { "$type": "color", "$value": "TODO", "$figmaKey": "8f14d15a269a8b8905954564b5e52ea633f48071" },
+      "bg-brand-solid":        { "$type": "color", "$value": "TODO", "$figmaKey": "636c7ddd6add7533a49be65d4042f36fbbebada6" },
+      "bg-brand-solid-2":      { "$type": "color", "$value": "TODO", "$figmaKey": "f8ecddbe3e2d114811fb89c73d2d313eb61cd7c4" },
+      "bg-brand-solidy-3":     { "$type": "color", "$value": "TODO", "$figmaKey": "1f8694d4242fe8bc6e1cee29887379886abc1bbd" },
+      "bg-brand-solidy-4":     { "$type": "color", "$value": "TODO", "$figmaKey": "4f520206e447fbfeb24d362134007520fc58a36a" },
+      "bg-always-black":       { "$type": "color", "$value": "TODO", "$figmaKey": "b71077d3ea5260b45739daaf1a147c7374ee3924" }
+    },
+    "foreground": {
+      "fg-white":      { "$type": "color", "$value": "TODO", "$figmaKey": "75f6935957f195e913d27c62c41cfd3dcc94d97c" },
+      "fg-black":      { "$type": "color", "$value": "TODO", "$figmaKey": "85290140735637e4028079788033b93f41048513" },
+      "fg-primary":    { "$type": "color", "$value": "TODO", "$figmaKey": "af35e0dee2b84016ed2272a3b93390343430b1a5" },
+      "fg-secondary":  { "$type": "color", "$value": "TODO", "$figmaKey": "9d099a995b976f8b86275b5c89ff0d39b25e71ee" },
+      "fg-tertiary":   { "$type": "color", "$value": "TODO", "$figmaKey": "fb90277510987da029b08aa34e9c9d7a81f4e9d3" },
+      "fg-quarterary": { "$type": "color", "$value": "TODO", "$figmaKey": "c4702f8aeed337c4ad32c8b1e219021b737bd130" },
+      "fg-quinary":    { "$type": "color", "$value": "TODO", "$figmaKey": "5d97229577af2b01664936b839bed1b53cf79cf8" }
+    },
+    "text": {
+      "text-primary":              { "$type": "color", "$value": "TODO", "$alias": "primitives.colours.gray.900",  "$figmaKey": "66124e68628dc79f31a7f295450f5367fa3dd83f" },
+      "text-secondary":            { "$type": "color", "$value": "TODO", "$alias": "primitives.colours.gray.700",  "$figmaKey": "a12bd73036cfdcc07c0a7c222a0328f834bd32f4", "$note": "Figma name has typo: 'secondry'" },
+      "text-tertiary":             { "$type": "color", "$value": "TODO", "$alias": "primitives.colours.gray.600",  "$figmaKey": "3e727ae5d44736098c835d52479c2beb58b2c98a" },
+      "text-quarterary":           { "$type": "color", "$value": "TODO", "$alias": "primitives.colours.gray.400",  "$figmaKey": "33cd913b264cb7672ce068a7b23a14269ba6b4f0" },
+      "text-primary-brand":        { "$type": "color", "$value": "TODO", "$alias": "primitives.colours.brand.900", "$figmaKey": "161130c4c5c9eae67448aac4dff8b7eb4e70527a" },
+      "text-secondary-brand":      { "$type": "color", "$value": "TODO", "$alias": "primitives.colours.brand.700", "$figmaKey": "2ab1895f7b9603916e8154b2874300dbb854e44e", "$note": "Figma name has typo: 'secondry'" },
+      "text-tertiary-brand":       { "$type": "color", "$value": "TODO", "$alias": "primitives.colours.brand.600", "$figmaKey": "df082fa1d76d062ca4f97209a79ddfff378e4669" },
+      "text-quarterary-brand":     { "$type": "color", "$value": "TODO", "$alias": "primitives.colours.brand.400", "$figmaKey": "f7a4200881dd769b8c1ce5cb3f5f993804217ab1" },
+      "text-primary-always-dark":  { "$type": "color", "$value": "TODO", "$figmaKey": "36514233f648939776069e7a12a956b03cb364af" },
+      "text-primary-always-light": { "$type": "color", "$value": "TODO", "$figmaKey": "c151578a52b0e685e1ca8432151ffacdf89da0f6" }
+    },
+    "icon": {
+      "icon-fg-grey":    { "$type": "color", "$value": "TODO", "$figmaKey": "2e5fbd454fcbece8a4470b0d6b4fd847bb7d55de" },
+      "icon-fg-brand":   { "$type": "color", "$value": "TODO", "$figmaKey": "9be08c05b416ac6780da7361eb0a978fa54a1ed5" },
+      "icon-fg-brand-2": { "$type": "color", "$value": "TODO", "$figmaKey": "4652df453200a2fcd5b68d0547c0561141f1eb21" },
+      "icon-fg-brand-3": { "$type": "color", "$value": "TODO", "$figmaKey": "efb36fd5845cdf39c1b04ebdd73a84b21aae7104" }
+    },
+    "line": {
+      "line-stroke-grey":   { "$type": "color", "$value": "TODO", "$figmaKey": "ba6cd50b49cf8e8e521e3a163714b7ab1e97a403" },
+      "line-stroke-dark":   { "$type": "color", "$value": "TODO", "$figmaKey": "cc9e1ff29513ff8fd457b2a6b116639775956117" },
+      "line-stroke-light":  { "$type": "color", "$value": "TODO", "$figmaKey": "f62f7360e9b53a5dbdbf9d987d3c78cacc310779" },
+      "line-stroke-accent": { "$type": "color", "$value": "TODO", "$figmaKey": "f55caa471628664ac2605ccd1928c962e4cd3912" }
+    }
+  },
+
+  "spacing": {
+    "$collection": "2. Spacing",
+    "$variableSetKey": "107b5f90f344038f6e0564639a7b8dd94bee1b6c",
+    "$type": "dimension",
+    "spacing-xxs": { "$value": "TODO", "$figmaKey": "812357e75abd6eceb7f66ffb4d612f37c3f4ff97" },
+    "spacing-xs":  { "$value": "TODO", "$figmaKey": "bae726bf9f1d69140d57211ff17ab3ce4f00d77a" },
+    "spacing-sm":  { "$value": "TODO", "$figmaKey": "29db959ca9b18db544d5cf6ba3bd8518cf98c583" },
+    "spacing-md":  { "$value": "TODO", "$figmaKey": "ca0563f1d144daca9429c2af5cfb929f6ce12379" },
+    "spacing-lg":  { "$value": "TODO", "$figmaKey": "00d5595cdbaa30746c8c9b8a8fd3df56b77a55f8" },
+    "spacing-xl":  { "$value": "TODO", "$figmaKey": "2ba47d68e29fbd6055bb6eb987abf6e4c10346b5" },
+    "spacing-2xl": { "$value": "TODO", "$figmaKey": "ae5bd2e4273a91f74a67e3b5cc2c71c8cea664f3" },
+    "spacing-3xl": { "$value": "TODO", "$figmaKey": "d5470856161fd08544aec81e8eb5769f5f6cf4a7" },
+    "spacing-4xl": { "$value": "TODO", "$figmaKey": "7492de1c264ea03c996a3278d65b3e5a700f51b8" },
+    "spacing-5xl": { "$value": "TODO", "$figmaKey": "e70fd4041b6b99afc1ba295ef7ef0e21cdc0ce67" },
+    "spacing-6xl": { "$value": "TODO", "$figmaKey": "ba4af04f71f305988f25fd4662de15790afb3797" },
+    "spacing-7xl": { "$value": "TODO", "$figmaKey": "4e1088891ed556933869a1c26529ca805a52d13b" },
+    "spacing-8xl": { "$value": "TODO", "$figmaKey": "de4ddd6fdbd181320e95dd3d2d36c0d32c81e371" },
+    "spacing-9xl": { "$value": "TODO", "$figmaKey": "cc90d05b01326bd7b9d5eabeafcbd3cb7fad5a66" }
+  },
+
+  "radius": {
+    "$collection": "3. Radius",
+    "$variableSetKey": "7e28a4bf5c18c2ac5512585a07bb2f9ef65b0e74",
+    "$type": "dimension",
+    "radius-none": { "$value": "TODO", "$figmaKey": "cf893f71dc23c8ada3ab2f8c3929ff46658c20e1" },
+    "radius-xxs":  { "$value": "TODO", "$figmaKey": "ad5e6d6c71c39139e49ff141e89d1fb94eed7263" },
+    "radius-xs":   { "$value": "TODO", "$figmaKey": "d722aa603046cb0c789d91994d4e1251358fea16" },
+    "radius-sm":   { "$value": "TODO", "$figmaKey": "5bc146edbfd16459617848efbddbf04c2530def0" },
+    "radius-md":   { "$value": "TODO", "$figmaKey": "353d76bd15a32313cae313d3287d684f29616cf5" },
+    "radius-lg":   { "$value": "TODO", "$figmaKey": "d2d76258b1b2ff7518255bc982291f3309d82629" },
+    "radius-xl":   { "$value": "TODO", "$figmaKey": "1f3798f8fcbd8fc99750e5b36ade7e0f56be450e" },
+    "radius-2xl":  { "$value": "TODO", "$figmaKey": "bdf1184f0160c419cc2e2d9e08634273ebc1d086" },
+    "radius-3xl":  { "$value": "TODO", "$figmaKey": "2b721e5aca288a3160530eccaac4bb2f3b3b1d42" },
+    "radius-4xl":  { "$value": "TODO", "$figmaKey": "7a0eae0db1040f4e35803b867f9a50699b6ce8f1" },
+    "radius-5xl":  { "$value": "TODO", "$figmaKey": "674589175c554252be00ccfc0b638a1a274d7fd3" }
+  },
+
+  "typography": {
+    "$type": "typography",
+    "$note": "These are Figma text styles (composite tokens combining fontFamily, fontSize, fontWeight, lineHeight). Values for fontSize/lineHeight/fontWeight are stored on the styles themselves and require a Figma desktop selection to extract.",
+    "display": {
+      "display-2xs":    { "$figmaStyleKey": "e2e93790e7fe86c1395a302d04fb3d57224ea744", "weight": "regular" },
+      "display-xs":     { "$figmaStyleKey": "874cbabc97997a3b59adb72e3ec5a7a091314d72", "weight": "regular" },
+      "display-sm-light":   { "$figmaStyleKey": "d74283c8fde3057769ef3ac9dc8077c4376b9b62", "weight": "light" },
+      "display-sm":     { "$figmaStyleKey": "295564dcbd1b5f1dd3ad0990bbc5b4712ca30fe5", "weight": "regular" },
+      "display-md":     { "$figmaStyleKey": "58279a7e1dee52e0e81f2c053edd3a61cf77fa0a", "weight": "regular" },
+      "display-lg":     { "$figmaStyleKey": "ccd563fca5208becfa8dbd4f00af7d353692cbe1", "weight": "regular" },
+      "display-xl":     { "$figmaStyleKey": "5a29acadadb54d53e7e057e522358bc02c1607a2", "weight": "regular" },
+      "display-2xl":    { "$figmaStyleKey": "b6bbc1f9a695c6659f47d8305d951fa0c483d5cb", "weight": "regular" },
+      "display-3xl":    { "$figmaStyleKey": "55519599264fbedc76dddc2ec60142e589d696e1", "weight": "regular" },
+      "display-4xl":    { "$figmaStyleKey": "5f63657f8fefb9bad65fbfeba7ae46711770848e", "weight": "regular" }
+    },
+    "text": {
+      "text-xs-regular":  { "$figmaStyleKey": "dc2a28117d20d6e710932bccdefc118a09dd7b16", "weight": "regular" },
+      "text-sm-regular":  { "$figmaStyleKey": "62c08fbfdf3a237e56a523736472f4719557f588", "weight": "regular" },
+      "text-sm-bold":     { "$figmaStyleKey": "e4b240606ba62de2d90b89d0d748d10fd1319e45", "weight": "bold" },
+      "text-md-regular":  { "$figmaStyleKey": "8da486cdbe52c8deb4699a5409c81dc63c01bc01", "weight": "regular" },
+      "text-md-bold":     { "$figmaStyleKey": "29c27a1f43c82fb3a253fe506ccc4619fcbec4c3", "weight": "bold" },
+      "text-lg-light":    { "$figmaStyleKey": "97c6e5b795db75b4b98a68aaab27018f25598d34", "weight": "light" },
+      "text-lg-regular":  { "$figmaStyleKey": "82ea122722e9b14d3d26e827804db88163e1f11a", "weight": "regular" },
+      "text-lg-bold":     { "$figmaStyleKey": "38770472701542a1961b99dc75522bc9f58c9f0a", "weight": "bold" },
+      "text-xl-light":    { "$figmaStyleKey": "378aec44e2989feaa34f338bcf9a09290cdf7486", "weight": "light" },
+      "text-xl-regular":  { "$figmaStyleKey": "3128e7863e4ab654eb9bb4ba3d585b2612dcef0f", "weight": "regular" },
+      "text-xl-bold":     { "$figmaStyleKey": "192842567568fa25844b80b15cc736d1464e59b6", "weight": "bold" },
+      "text-xxl-light":   { "$figmaStyleKey": "231356d9f093ba4e4e86abdd77bc3a9897124830", "weight": "light" },
+      "text-xxl-regular": { "$figmaStyleKey": "b12e6232d48a3aa022c2c55ad1973fe84af36d92", "weight": "regular" },
+      "text-xxl-bold":    { "$figmaStyleKey": "22285127f7b85c9a0a0f4415a7b9eaf84a3cf3ce", "weight": "bold" }
+    }
+  },
+
+  "_howToFillInValues": {
+    "summary": "Token names, structure, and Figma keys are captured. Raw values (hex codes, px values, font sizes) need to be retrieved separately.",
+    "options": [
+      {
+        "name": "Option A — Figma desktop selection (fastest)",
+        "steps": [
+          "1. Open the file in your Figma desktop app",
+          "2. Select the design system frame (node 25377-58418)",
+          "3. Re-run extraction with this MCP — it can then return values"
+        ]
+      },
+      {
+        "name": "Option B — Figma REST API",
+        "steps": [
+          "1. Generate a Figma personal access token at figma.com/settings",
+          "2. Call GET https://api.figma.com/v1/files/h48MlMByD9rUOU8LKthOh2/variables/local with header 'X-Figma-Token: <token>'",
+          "3. Map the response 'modes' onto the $figmaKey values above"
+        ]
+      },
+      {
+        "name": "Option C — Local Variables export plugin",
+        "steps": [
+          "1. In Figma, install a plugin like 'Variables Export' or 'Design Tokens'",
+          "2. Export to JSON",
+          "3. Merge into this file by matching token names"
+        ]
+      }
+    ]
+  }
+}
